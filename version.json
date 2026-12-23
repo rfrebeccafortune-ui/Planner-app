@@ -1,7 +1,7 @@
 {
- "versionCode": 4,
- "versionName": "1.3",
- "apk": "TheSelfCenter-1.3.apk",
- "sha256": "b4b0f245c90df51086a20c15aef891f641ecdc0f50273791796f5d04a523bd79",
- "notes": "Two home screen widgets: breath and screen time"
+ "versionCode": 5,
+ "versionName": "1.4",
+ "apk": "TheSelfCenter-1.4.apk",
+ "sha256": "220ab690327a0532ced05f2aea640aeef9a2fc4de8073d51327d7ac6bb58bc97",
+ "notes": "Breath settings, small steps with confetti, self-checking habits, sharing, look-back, backups"
 }
