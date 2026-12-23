@@ -1,7 +1,7 @@
 {
- "versionCode": 1,
- "versionName": "1.0",
- "apk": "TheSelfCenter-1.0.apk",
- "sha256": "086029b1c66860ef8a088171d4f8c3b0ffc84bebcd21f8a4608898640546303e",
- "notes": "First version"
+ "versionCode": 2,
+ "versionName": "1.1",
+ "apk": "TheSelfCenter-1.1.apk",
+ "sha256": "3a60431ac8809cbbcf7e0b498d3a39fd3b5cbc5dcf44633a454bda3d9fd96c81",
+ "notes": "Habit tracker, icons, breathing tab, less text"
 }
