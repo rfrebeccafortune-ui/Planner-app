@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "apk": "TheSelfCenter-1.4.apk",
- "sha256": "220ab690327a0532ced05f2aea640aeef9a2fc4de8073d51327d7ac6bb58bc97",
- "notes": "Breath settings, small steps with confetti, self-checking habits, sharing, look-back, backups"
+ "versionCode": 6,
+ "versionName": "1.5",
+ "apk": "TheSelfCenter-1.5.apk",
+ "sha256": "3ce8f19532a3207e36c75e45f59d334072795fbc4f0852a8d5cab536ffe90115",
+ "notes": "Money from selling, with sales spotted for you"
 }
