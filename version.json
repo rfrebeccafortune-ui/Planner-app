@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "apk": "TheSelfCenter-1.6.apk",
- "sha256": "672121b0bdcd0697402af3eec90e15f84263d7d07258ea0453eb77cd0c4a62c4",
- "notes": "The no-buy now runs all of 2027"
+ "versionCode": 8,
+ "versionName": "1.7",
+ "apk": "TheSelfCenter-1.7.apk",
+ "sha256": "9009dd5b0d16cc6f35350bb6d04db9873afb1b2bc886592b4bdd48f6f27eecd4",
+ "notes": "Simpler: one habit list, four tabs, and a cozier hard day button"
 }
