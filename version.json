@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
- "apk": "TheSelfCenter-1.7.apk",
- "sha256": "9009dd5b0d16cc6f35350bb6d04db9873afb1b2bc886592b4bdd48f6f27eecd4",
- "notes": "Simpler: one habit list, four tabs, and a cozier hard day button"
+ "versionCode": 9,
+ "versionName": "1.8",
+ "apk": "TheSelfCenter-1.8.apk",
+ "sha256": "ecd3e10815cce33017e7ea8745ef86577181c1f93fed8c298066b6f0ba8675c9",
+ "notes": "A soft chime when breathing is done"
 }
