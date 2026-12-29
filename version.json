@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
- "apk": "TheSelfCenter-1.8.apk",
- "sha256": "ecd3e10815cce33017e7ea8745ef86577181c1f93fed8c298066b6f0ba8675c9",
- "notes": "A soft chime when breathing is done"
+ "versionCode": 10,
+ "versionName": "1.9",
+ "apk": "TheSelfCenter-1.9.apk",
+ "sha256": "83831421d29ad8b57783f5b8723b5869aae95d040dc0d95dd407312b0b6dc6e3",
+ "notes": "Swiping no longer gets past the breath; triple tap skips it"
 }
